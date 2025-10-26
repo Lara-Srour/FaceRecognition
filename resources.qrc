@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>GUI/stop.png</file>
+    <file>GUI/video-camera.png</file>
+    <file>GUI/webcam.jpeg</file>
+    <file>GUI/alert-win.png</file>
+  </qresource>
+</RCC>
